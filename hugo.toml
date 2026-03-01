@@ -1,0 +1,10 @@
+baseURL = 'https://braz.one/'
+languageCode = 'pt-br'
+title = 'braz.one'
+theme = 'nostyleplease'
+
+[params]
+  favicon = "/favicon.svg"
+  [params.theme_config]
+    appearance = "dark"
+    isShowFooter = true
